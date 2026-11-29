@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Data: never commit raw or processed data
+data/
+
+# Spark leftovers
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Secrets (Azure keys later)
+.env
+
+# Editor and OS clutter
+.vscode/
+.ipynb_checkpoints/
+*.Zone.Identifier
